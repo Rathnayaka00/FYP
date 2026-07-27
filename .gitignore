@@ -1,0 +1,43 @@
+# AI Assistant Configurations (from your directory)
+.claude/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python Cache & Byte-compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+.venv/
+Pipfile.lock
+
+# Common Machine Learning Output / Data Directories
+# (Uncomment these if you create these folders during training)
+# data/
+# models/
+# checkpoints/
+# logs/
+
+# Large Model Weights and Data Files
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.csv
+*.parquet
+*.json
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
